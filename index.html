@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VetTrack • AI Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">💙</div>
+          <div class="brand-name">VetTrack</div>
+        </div>
+
+        <div class="user-block">
+          <div class="user-avatar" aria-hidden="true">D</div>
+          <div class="user-meta">
+            <div class="welcome">Welcome back</div>
+            <div class="user-name">Dr. Sarah Johnson</div>
+            <div class="user-role">Admin</div>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a class="nav-item" href="#">Dashboard</a>
+          <a class="nav-item" href="#">Pet Owners</a>
+          <a class="nav-item" href="#">Pet Records</a>
+          <a class="nav-item" href="#">Appointments</a>
+          <a class="nav-item" href="#">Services</a>
+          <a class="nav-item" href="#">Inventory</a>
+          <a class="nav-item" href="#">Billing</a>
+          <a class="nav-item" href="#">Branch Management</a>
+          <a class="nav-item" href="#">Activity Monitoring</a>
+          <a class="nav-item" href="#">Medication Tracking</a>
+          <a class="nav-item" href="#">SMS Management</a>
+          <a class="nav-item" href="#">Notifications</a>
+          <a class="nav-item" href="#">Reports</a>
+          <a class="nav-item active" href="#">AI Assistant</a>
+          <a class="nav-item" href="#">Settings</a>
+          <div class="nav-sep"></div>
+          <a class="nav-item danger" href="#">Logout</a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="top-left">
+            <button class="icon-btn" aria-label="Back">⟵</button>
+            <button class="icon-btn" aria-label="Forward">⟶</button>
+            <div class="divider"></div>
+            <form class="search" role="search" onsubmit="return false;">
+              <input id="globalSearch" type="search" placeholder="Search pets, owners, appointments…" aria-label="Search" />
+            </form>
+          </div>
+          <div class="top-right">
+            <button class="icon-btn" aria-label="Notifications">🔔<span class="badge">3</span></button>
+            <div class="user-chip">
+              <div class="avatar small">D</div>
+              <span>Dr. Sarah Johnson</span>
+              <span class="role">Admin</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="page-header">
+          <div>
+            <h1>AI Assistant</h1>
+            <p class="muted">Get intelligent insights and assistance for your clinic</p>
+          </div>
+          <span class="ai-badge" title="Powered by AI">AI Powered</span>
+        </section>
+
+        <section class="content-grid">
+          <div class="column main-col">
+            <div class="card chat">
+              <div class="card-header">
+                <h2>Chat with AI Assistant</h2>
+              </div>
+              <div id="chatWindow" class="chat-window" aria-live="polite">
+                <div class="message-row assistant">
+                  <div class="avatar" aria-hidden="true">🤖</div>
+                  <div class="bubble">
+                    <p>Hello! I’m your VetTrack AI Assistant. I can help you with clinic insights, appointment scheduling, inventory management, and more. What would you like to know?</p>
+                    <span class="time">Just now</span>
+                  </div>
+                </div>
+              </div>
+              <form id="chatForm" class="chat-input" autocomplete="off">
+                <input id="chatText" type="text" placeholder="Ask me anything about your clinic…" aria-label="Message" />
+                <button class="send-btn" type="submit" aria-label="Send">➤</button>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Quick Suggestions</h3>
+              </div>
+              <div class="suggestions">
+                <button class="suggestion" data-msg="Show me today’s appointment summary">
+                  📈 <span>Show me today’s appointment summary</span>
+                </button>
+                <button class="suggestion" data-msg="What inventory items need reordering?">
+                  🧪 <span>What inventory items need reordering?</span>
+                </button>
+                <button class="suggestion" data-msg="Generate a weekly revenue report">
+                  💹 <span>Generate a weekly revenue report</span>
+                </button>
+                <button class="suggestion" data-msg="Find available appointment slots tomorrow">
+                  🗓️ <span>Find available appointment slots tomorrow</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="column side-col">
+            <div class="card">
+              <div class="card-header">
+                <h3>AI Insights</h3>
+              </div>
+              <div class="insights">
+                <div class="insight">
+                  <div class="insight-head">
+                    <div class="title">Peak Hours Analysis</div>
+                    <span class="pill medium">medium</span>
+                  </div>
+                  <p>Your busiest appointment times are 10 AM – 12 PM and 2 PM – 4 PM</p>
+                  <div class="tags"><span>scheduling</span></div>
+                </div>
+                <div class="insight">
+                  <div class="insight-head">
+                    <div class="title">Revenue Opportunity</div>
+                    <span class="pill high">high</span>
+                  </div>
+                  <p>Dental cleanings show 23% higher profit margins than average services</p>
+                  <div class="tags"><span>financial</span></div>
+                </div>
+                <div class="insight">
+                  <div class="insight-head">
+                    <div class="title">Client Retention</div>
+                    <span class="pill medium">medium</span>
+                  </div>
+                  <p>15 clients haven’t visited in over 6 months — consider follow‑up</p>
+                  <div class="tags"><span>clients</span></div>
+                </div>
+                <div class="insight">
+                  <div class="insight-head">
+                    <div class="title">Inventory Alert</div>
+                    <span class="pill high">high</span>
+                  </div>
+                  <p>Based on usage patterns, you’ll need to reorder vaccines in 5 days</p>
+                  <div class="tags"><span>inventory</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>AI Capabilities</h3>
+              </div>
+              <ul class="capabilities">
+                <li>Appointment scheduling</li>
+                <li>Inventory predictions</li>
+                <li>Revenue analysis</li>
+                <li>Client insights</li>
+                <li>Operational recommendations</li>
+              </ul>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </body>
+  </html>
+
