@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VetTrack - Settings</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top navbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn" aria-label="Toggle menu">
+            <span class="icon">{ }</span>
+          </button>
+          <a class="logo" href="#">
+            <span class="logo-mark">❤</span>
+            <span class="logo-text">VetTrack</span>
+          </a>
+        </div>
+        <div class="topbar-center">
+          <div class="search">
+            <input type="text" placeholder="Search pets, owners, appointments..." />
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">
+            <span class="dot"></span>
+            <span class="icon">🔔</span>
+          </button>
+          <div class="user">
+            <div class="avatar">D</div>
+            <div class="user-meta">
+              <div class="user-name">Dr. Sarah Johnson</div>
+              <div class="user-role">Admin</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="welcome">
+            <div class="welcome-label">Welcome back</div>
+            <div class="welcome-name">Dr. Sarah Johnson</div>
+            <div class="welcome-role">Admin</div>
+          </div>
+
+          <nav class="nav">
+            <div class="nav-section">
+              <a class="nav-item" href="#">Dashboard</a>
+              <a class="nav-item" href="#">Pet Owners</a>
+              <a class="nav-item" href="#">Pet Records</a>
+              <a class="nav-item" href="#">Appointments</a>
+              <a class="nav-item" href="#">Services</a>
+              <a class="nav-item" href="#">Inventory</a>
+              <a class="nav-item" href="#">Billing</a>
+              <a class="nav-item" href="#">Branch Management</a>
+              <a class="nav-item" href="#">Activity Monitoring</a>
+              <a class="nav-item" href="#">Medication Tracking</a>
+              <a class="nav-item" href="#">SMS Management</a>
+              <a class="nav-item" href="#">Notifications</a>
+              <a class="nav-item" href="#">Reports</a>
+              <a class="nav-item" href="#">AI Assistant</a>
+            </div>
+            <div class="nav-section">
+              <a class="nav-item active" href="#">Settings</a>
+              <a class="nav-item danger" href="#">Logout</a>
+            </div>
+          </nav>
+        </aside>
+
+        <!-- Main content -->
+        <main class="content">
+          <div class="content-header">
+            <h1>Settings</h1>
+            <p>Manage your account and clinic preferences</p>
+          </div>
+
+          <div class="settings-grid">
+            <div class="settings-menu card">
+              <div class="card-title">Settings</div>
+              <ul class="menu-list">
+                <li><a href="#" class="menu-item">Profile</a></li>
+                <li><a href="#" class="menu-item">Notifications</a></li>
+                <li><a href="#" class="menu-item selected">Security</a></li>
+                <li><a href="#" class="menu-item">Clinic Settings</a></li>
+                <li><a href="#" class="menu-item">Appearance</a></li>
+                <li><a href="#" class="menu-item">System</a></li>
+              </ul>
+            </div>
+
+            <div class="settings-detail">
+              <div class="detail-actions">
+                <button class="primary">Save Changes</button>
+              </div>
+
+              <section class="card">
+                <div class="card-title">Password &amp; Security</div>
+                <div class="form">
+                  <label class="field">
+                    <span>Current Password</span>
+                    <input type="password" placeholder="" />
+                  </label>
+                  <label class="field">
+                    <span>New Password</span>
+                    <input type="password" placeholder="" />
+                  </label>
+                  <label class="field">
+                    <span>Confirm New Password</span>
+                    <input type="password" placeholder="" />
+                  </label>
+                </div>
+              </section>
+
+              <section class="card">
+                <div class="card-title">Two-Factor Authentication</div>
+                <div class="twofa-row">
+                  <div>
+                    <div class="twofa-title">Enable 2FA</div>
+                    <div class="muted">Add an extra layer of security to your account</div>
+                  </div>
+                  <div class="badge">Not Enabled</div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
