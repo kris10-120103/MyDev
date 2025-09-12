@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VetTrack - Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="logo">
+          <span class="logo-mark">❤</span>
+          <span class="logo-text">VetTrack</span>
+        </div>
+        <div class="search">
+          <input type="text" placeholder="Search pets, owners, appointments..." aria-label="Search" />
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn" aria-label="Notifications">
+          <span class="dot"></span>
+          🔔
+        </button>
+        <div class="user">
+          <div class="avatar">D</div>
+          <div class="user-info">
+            <div class="user-name">Dr. Sarah Johnson</div>
+            <div class="user-role">Admin</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="content-wrap">
+      <aside class="sidebar">
+        <div class="welcome">Welcome back<br><strong>Dr. Sarah Johnson</strong><br><span>Admin</span></div>
+        <nav class="nav">
+          <a>Dashboard</a>
+          <a>Pet Owners</a>
+          <a>Pet Records</a>
+          <a>Appointments</a>
+          <a>Services</a>
+          <a>Inventory</a>
+          <a>Billing</a>
+          <a>Branch Management</a>
+          <a>Activity Monitoring</a>
+          <a>Medication Tracking</a>
+          <a>SMS Management</a>
+          <a>Notifications</a>
+          <a>Reports</a>
+          <a>AI Assistant</a>
+          <a class="active">Settings</a>
+          <a class="logout">Logout</a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <div class="page-header">
+          <h1>Settings</h1>
+          <p>Manage your account and clinic preferences</p>
+        </div>
+
+        <div class="settings-grid">
+          <div class="settings-menu card">
+            <h3>Settings</h3>
+            <ul>
+              <li>Profile</li>
+              <li>Notifications</li>
+              <li>Security</li>
+              <li class="selected">Clinic Settings</li>
+              <li>Appearance</li>
+              <li>System</li>
+            </ul>
+          </div>
+
+          <section class="settings-content card">
+            <div class="section-header">
+              <h3>Clinic Information</h3>
+              <button class="primary">Save Changes</button>
+            </div>
+
+            <form class="form" onsubmit="return false;">
+              <div class="row two">
+                <label class="field">
+                  <span>Clinic Name</span>
+                  <input type="text" value="VetTrack Animal Hospital" />
+                </label>
+                <label class="field">
+                  <span>Phone Number</span>
+                  <input type="text" value="+1 (555) 987-6543" />
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Address</span>
+                <input type="text" value="123 Pet Care Lane, Animal City, AC 12345" />
+              </label>
+
+              <div class="divider"></div>
+
+              <h4>Operating Hours</h4>
+
+              <div class="hours">
+                <div class="hours-row">
+                  <div class="day">Monday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" aria-label="Monday open" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="06:00 PM" aria-label="Monday close" />
+                    <button class="circle" aria-label="More">⏺</button>
+                  </div>
+                </div>
+                <div class="hours-row">
+                  <div class="day">Tuesday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="06:00 PM" />
+                    <button class="circle">⏺</button>
+                  </div>
+                </div>
+                <div class="hours-row">
+                  <div class="day">Wednesday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="06:00 PM" />
+                    <button class="circle">⏺</button>
+                  </div>
+                </div>
+                <div class="hours-row">
+                  <div class="day">Thursday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="06:00 PM" />
+                    <button class="circle">⏺</button>
+                  </div>
+                </div>
+                <div class="hours-row">
+                  <div class="day">Friday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="06:00 PM" />
+                    <button class="circle">⏺</button>
+                  </div>
+                </div>
+                <div class="hours-row">
+                  <div class="day">Saturday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="06:00 PM" />
+                    <button class="circle">⏺</button>
+                  </div>
+                </div>
+                <div class="hours-row">
+                  <div class="day">Sunday</div>
+                  <div class="time-pair">
+                    <input class="time" type="text" value="09:00 AM" />
+                    <span class="to">to</span>
+                    <input class="time" type="text" value="03:00 PM" />
+                    <button class="circle">⏺</button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
